@@ -1,0 +1,123 @@
+body{
+    background-color: rgb(253, 245, 234);
+    display: flex;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+header{
+    height: fit-content;
+    width: 100%;
+}
+main{
+    width: 95%;
+    margin-top: 2%;
+    
+}
+
+#head{
+    background-color: rgb(42, 56, 73);
+
+}
+#logo{
+    height: 70px;
+}
+#nav{
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-items: center;
+    font-size: 17px;
+    background-color: rgb(59, 78, 101);
+    height: 50px;
+    gap: 5px;
+    
+}
+#nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 1%;
+}
+
+#gift{
+    background-color: rgb(255, 105, 50);
+    height: 30px;
+    color: white;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+    
+}
+
+#ban{
+    margin-top: 3%;
+    background-color: rgb(39, 111, 99);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+#card-section{
+    margin-top: 3%;
+    width: 100%;
+    height: fit-content;
+    background-color: white;
+    padding-top: 2%;
+    padding-bottom: 1%;
+}
+
+#cards-header{
+    margin-left: 2%;
+
+}
+
+
+
+
+#cards-header span {
+    font-size: 20px;
+    font-weight: bold;
+    padding-top: 50px;
+    
+}
+
+#cards-header a {
+    color: #007185;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 15px;
+    margin-left: 1%;
+    
+}
+
+#cards-container{
+    margin-top: 2%;
+    display: flex;
+    gap: 2%;
+    justify-content: space-around;
+    
+}
+
+.card{
+    border-radius: 15px;
+    height: 450px;
+    
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card-img {
+    height: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
